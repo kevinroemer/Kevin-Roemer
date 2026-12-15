@@ -1,0 +1,1 @@
+"Aren't people supposed to be scared of coyotes? That's just 'cause they sound scary, man. In one-on-one combat, either of us could take down a coyote, no problem. What? Now, cheetahs are another story."
